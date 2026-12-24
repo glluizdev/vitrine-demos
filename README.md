@@ -12,7 +12,7 @@ npm run typecheck
 
 Rotas: `/`, `/barbearia`, `/odontologia`, `/fisioterapia`, `/salao`.
 
-Para abrir no celular, use a mesma rede Wi-Fi e o endereço "Network" mostrado no terminal. Um link para enviar a clientes exige hospedagem (nada foi publicado).
+Para abrir no celular, use a mesma rede Wi-Fi e o endereço "Network" mostrado no terminal. Versão publicada: https://vitrine-demos-eight.vercel.app
 
 ## Seu WhatsApp
 Em `src/config.ts`, preencha `WHATSAPP_PADRAO` com país, DDD e número. Vazio, o botão mostra só a prévia.
@@ -25,8 +25,9 @@ O campo `whatsapp` de um negócio tem prioridade sobre o padrão. O número fica
 4. Ao virar um site real, revise o aviso "fictício" (`src/main.tsx`, `src/components/Blocos.tsx`), a frase em `seo.descricao` e o bloqueio de indexação (`index.html`, `public/_headers`).
    Em saúde, confirme com o cliente as regras do conselho profissional antes de publicar.
 
-## Publicação futura
-Copie `.env.example` para `.env`, defina `SITE_URL` e rode o build. A hospedagem precisa servir `dist/<rota>/index.html`.
+## Publicação
+O `vercel.json` define `npm run build`, saída `dist` e os cabeçalhos de demonstração. Na Vercel, a variável `SITE_URL` deve apontar para a URL pública definitiva (usada na imagem de compartilhamento gerada em `dist/<rota>/index.html`).
+Localmente, copie `.env.example` para `.env`, defina `SITE_URL` e rode o build. A hospedagem precisa servir `dist/<rota>/index.html`.
 `_headers` só funciona em algumas hospedagens; a meta `noindex` vale em todas. O `noindex` não torna o link privado.
 
 ## Origem das imagens
