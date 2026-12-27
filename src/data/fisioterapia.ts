@@ -49,6 +49,7 @@ export const fisioterapia: Negocio = {
       legenda: "Box de atendimento"
     }
   ],
+  agenda: { servicos: ['Sessão de fisioterapia', 'Pilates em pequeno grupo', 'Atendimento domiciliar'], semSabado: true },
   whatsapp: "",
   endereco: "Endereço ilustrativo — Rua do Exemplo, 100",
   cores: {

@@ -45,3 +45,17 @@ details{border-bottom:1px solid #b9dde6;max-width:40rem}summary{padding:1rem 0;f
 
 .inicio{max-width:40rem;margin:auto;padding:2rem 1.25rem}.inicio h1{font-size:2.4rem}
 .inicio a{display:flex;flex-direction:column;padding:1.5rem;margin:1rem 0;border-radius:10px;text-decoration:none}.inicio span{text-decoration:underline}
+
+.agendar fieldset{border:0;padding:0;margin:0 0 1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.agendar legend{font-weight:700;margin-bottom:.5rem}
+.agendar label{position:relative;cursor:pointer}.agendar input{position:absolute;opacity:0}
+.agendar span{display:flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:2px solid #ffffff66}
+.agendar input:checked+span{background:var(--destaque);border-color:var(--destaque);color:var(--sobre);font-weight:700}
+.agendar input:focus-visible+span{outline:3px solid currentColor;outline-offset:3px}
+.agendar .botao:disabled{opacity:.5;cursor:default}
+.balao{white-space:pre-line}
+
+.odontologia .agendar span,.fisioterapia .agendar span{border-color:var(--destaque)}
+.odontologia .agendar span{border-radius:99px}
+.fisioterapia .agendar span{border-radius:8px}
+.salao .agendar span{border-radius:1rem 0}

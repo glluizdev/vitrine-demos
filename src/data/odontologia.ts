@@ -60,6 +60,7 @@ export const odontologia: Negocio = {
     }
   ],
   galeria: [],
+  agenda: { servicos: ['Avaliação odontológica', 'Limpeza', 'Avaliação para aparelho'], semSabado: true },
   whatsapp: "",
   endereco: "Endereço ilustrativo — Rua do Exemplo, 100",
   cores: {

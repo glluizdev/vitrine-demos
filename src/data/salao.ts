@@ -65,6 +65,7 @@ export const salao: Negocio = {
       legenda: "Esmaltação"
     }
   ],
+  agenda: { servicos: ['Corte', 'Coloração', 'Tratamento', 'Penteado', 'Manicure'], horarios: ['10:30', '11:30', '14:30', '16:00'] },
   whatsapp: "",
   endereco: "Endereço ilustrativo — Rua do Exemplo, 100",
   cores: {

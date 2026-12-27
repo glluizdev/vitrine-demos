@@ -17,6 +17,8 @@ export interface Negocio {
   horarios: { dias: string; horas: string }[]
   servicos: Item[]
   galeria: Imagem[]
+  /** Ajustes do agendamento de exemplo. Sem isto, usa os serviços da página e os horários padrão. */
+  agenda?: { servicos?: string[]; horarios?: string[]; semSabado?: boolean }
   sobre?: string
   duvidas?: Item[]
 }
